@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational",
+  "counts": {
+    "information_order_instances": 10125,
+    "discount_instances": 720,
+    "robust_selection_instances": 10125,
+    "robust_premise_satisfied": 891,
+    "illustrative_scenarios": 14,
+    "waiting_threshold_instances": 48,
+    "replacement_bound_instances": 6400,
+    "viability_instances": 972
+  },
+  "scenarios": [
+    {
+      "id": "live-channel",
+      "baseline": "1/2",
+      "gross_live": "4/5",
+      "cost": "1/10",
+      "net_gain": "1/5",
+      "interpretation": "Fresh decision-relevant channel helps after the specified cost"
+    },
+    {
+      "id": "expensive-channel",
+      "baseline": "1/2",
+      "gross_live": "4/5",
+      "cost": "2/5",
+      "net_gain": "-1/10",
+      "interpretation": "Cost reverses the net preference"
+    },
+    {
+      "id": "duplicate-channel",
+      "baseline": "4/5",
+      "gross_live": "4/5",
+      "cost": "0",
+      "net_gain": "0",
+      "interpretation": "Duplicate evidence adds no decision value"
+    },
+    {
+      "id": "goal-irrelevant",
+      "baseline": "1",
+      "gross_live": "1",
+      "cost": "0",
+      "net_gain": "0",
+      "interpretation": "Information about the state does not change the preferred action"
+    },
+    {
+      "id": "functional-replacement",
+      "baseline": "4/5",
+      "gross_live": "4/5",
+      "cost": "0",
+      "net_gain": "0",
+      "interpretation": "An equally reliable replacement matches this task; no human uniqueness built into the model"
+    },
+    {
+      "id": "short-horizon",
+      "gap": "-4",
+      "interpretation": "g=4, b=8, delta=1, n=1 favors destruction in the toy ledger"
+    },
+    {
+      "id": "longer-horizon",
+      "gap": "4",
+      "interpretation": "Same ledger, n=3 favors preservation"
+    },
+    {
+      "id": "heavy-discount",
+      "upper_bound_gap": "-68/9",
+      "interpretation": "delta=1/10 never overturns the initial benefit in this example"
+    },
+    {
+      "id": "estimate-boundary",
+      "estimated_gap": "0",
+      "interpretation": "A tie can select destruction; the robust theorem requires strict margin"
+    },
+    {
+      "id": "objective-change",
+      "chosen": "destroy",
+      "interpretation": "Exact knowledge alone does not determine a humane objective"
+    },
+    {
+      "id": "support-substitution",
+      "viable": true,
+      "interpretation": "Human removal need not logically remove every possible support system"
+    },
+    {
+      "id": "coercive-retention",
+      "unconstrained_values": {
+        "autonomous": 2,
+        "coerced": 3
+      },
+      "unconstrained_choice": "coerced",
+      "interpretation": "Instrumental retention does not imply autonomy protection"
+    },
+    {
+      "id": "decision-preserving-packaging",
+      "raw_value": "11/12",
+      "packaged_value": "11/12",
+      "interpretation": "Merging records with a shared preferred action preserves value"
+    },
+    {
+      "id": "decision-losing-packaging",
+      "raw_value": "11/12",
+      "packaged_value": "7/12",
+      "interpretation": "Merging records with incompatible optimal actions reduces value"
+    }
+  ],
+  "delayed_failure_example": {
+    "one_step_kernel": [
+      "S"
+    ],
+    "two_step_kernel": [
+      "S"
+    ]
+  },
+  "scope": "Finite authored instances, not human/AI experiments and not proof-assistant certification."
+}

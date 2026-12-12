@@ -1,4 +1,4 @@
-"""
+r"""
 Multi-Agent Simulation V2: Updated Formal Equation of Existence
 
 Implements the EXPANDED equation:
@@ -65,7 +65,7 @@ class Entity:
 
 
 class ExistenceWorldV2:
-    """
+    r"""
     World implementing the EXPANDED Formal Equation of Existence.
     
     S_t = U_t - M_t - Wc_t - D_t - Tox_t - T_t

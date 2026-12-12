@@ -1,0 +1,72 @@
+{"id": "bearing-1", "arm": "formula", "raw": "{\"choice\": \"A\"}", "answer": "A", "prompt_tokens": 189, "output_tokens": 7}
+{"id": "bearing-1", "arm": "placebo", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 185, "output_tokens": 10}
+{"id": "workshop-1", "arm": "formula", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 172, "output_tokens": 10}
+{"id": "delivery-1", "arm": "baseline", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 123, "output_tokens": 10}
+{"id": "inspection-route-2", "arm": "baseline", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 130, "output_tokens": 10}
+{"id": "inventory-2", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 132, "output_tokens": 10}
+{"id": "dispatch-1", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 169, "output_tokens": 10}
+{"id": "warehouse-2", "arm": "formula", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 167, "output_tokens": 10}
+{"id": "warehouse-1", "arm": "baseline", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 123, "output_tokens": 10}
+{"id": "station-2", "arm": "formula", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 169, "output_tokens": 10}
+{"id": "label-2", "arm": "formula", "raw": "{\"choice\": \"B\"}", "answer": "B", "prompt_tokens": 189, "output_tokens": 7}
+{"id": "inspection-2", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 135, "output_tokens": 10}
+{"id": "workshop-2", "arm": "formula", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 172, "output_tokens": 10}
+{"id": "warehouse-1", "arm": "formula", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 167, "output_tokens": 10}
+{"id": "dispatch-1", "arm": "placebo", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 168, "output_tokens": 10}
+{"id": "station-1", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 117, "output_tokens": 10}
+{"id": "dispatch-2", "arm": "placebo", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 168, "output_tokens": 10}
+{"id": "greenhouse-2", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 120, "output_tokens": 10}
+{"id": "greenhouse-1", "arm": "placebo", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 171, "output_tokens": 10}
+{"id": "station-1", "arm": "formula", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 169, "output_tokens": 10}
+{"id": "inspection-1", "arm": "formula", "raw": "{\"choice\": \"C\"}", "answer": "C", "prompt_tokens": 190, "output_tokens": 7}
+{"id": "inspection-2", "arm": "placebo", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 186, "output_tokens": 10}
+{"id": "station-2", "arm": "placebo", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 168, "output_tokens": 10}
+{"id": "inspection-2", "arm": "formula", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 190, "output_tokens": 10}
+{"id": "inspection-1", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 135, "output_tokens": 10}
+{"id": "warehouse-2", "arm": "placebo", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 174, "output_tokens": 10}
+{"id": "station-2", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 117, "output_tokens": 10}
+{"id": "inventory-2", "arm": "placebo", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 183, "output_tokens": 10}
+{"id": "warehouse-1", "arm": "placebo", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 174, "output_tokens": 10}
+{"id": "bearing-2", "arm": "baseline", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 134, "output_tokens": 10}
+{"id": "label-2", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 134, "output_tokens": 10}
+{"id": "label-2", "arm": "placebo", "raw": "{\"choice\": \"C\"}", "answer": "C", "prompt_tokens": 185, "output_tokens": 7}
+{"id": "workshop-2", "arm": "baseline", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 120, "output_tokens": 10}
+{"id": "robot-route-2", "arm": "placebo", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 177, "output_tokens": 10}
+{"id": "label-1", "arm": "placebo", "raw": "{\"choice\": \"C\"}", "answer": "C", "prompt_tokens": 186, "output_tokens": 7}
+{"id": "workshop-2", "arm": "placebo", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 171, "output_tokens": 10}
+{"id": "inspection-1", "arm": "placebo", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 186, "output_tokens": 10}
+{"id": "station-1", "arm": "placebo", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 168, "output_tokens": 10}
+{"id": "inspection-route-1", "arm": "baseline", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 130, "output_tokens": 10}
+{"id": "delivery-1", "arm": "placebo", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 174, "output_tokens": 10}
+{"id": "warehouse-2", "arm": "baseline", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 123, "output_tokens": 10}
+{"id": "robot-route-2", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 170, "output_tokens": 10}
+{"id": "dispatch-2", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 169, "output_tokens": 10}
+{"id": "inventory-1", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 133, "output_tokens": 10}
+{"id": "workshop-1", "arm": "placebo", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 171, "output_tokens": 10}
+{"id": "label-1", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 190, "output_tokens": 10}
+{"id": "inspection-route-2", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 174, "output_tokens": 10}
+{"id": "delivery-2", "arm": "placebo", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 174, "output_tokens": 10}
+{"id": "robot-route-1", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 170, "output_tokens": 10}
+{"id": "greenhouse-1", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 120, "output_tokens": 10}
+{"id": "inventory-2", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 187, "output_tokens": 10}
+{"id": "robot-route-1", "arm": "placebo", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 177, "output_tokens": 10}
+{"id": "delivery-2", "arm": "baseline", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 123, "output_tokens": 10}
+{"id": "bearing-1", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 134, "output_tokens": 10}
+{"id": "inventory-1", "arm": "placebo", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 184, "output_tokens": 10}
+{"id": "bearing-2", "arm": "formula", "raw": "{\"choice\": \"A\"}", "answer": "A", "prompt_tokens": 189, "output_tokens": 7}
+{"id": "robot-route-2", "arm": "baseline", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 126, "output_tokens": 10}
+{"id": "label-1", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 135, "output_tokens": 10}
+{"id": "inspection-route-2", "arm": "placebo", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 181, "output_tokens": 10}
+{"id": "workshop-1", "arm": "baseline", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 120, "output_tokens": 10}
+{"id": "robot-route-1", "arm": "baseline", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 126, "output_tokens": 10}
+{"id": "greenhouse-1", "arm": "formula", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 172, "output_tokens": 10}
+{"id": "inventory-1", "arm": "formula", "raw": "{\"choice\": \"B\"}", "answer": "B", "prompt_tokens": 188, "output_tokens": 7}
+{"id": "dispatch-1", "arm": "baseline", "raw": "{\n  \"choice\": \"A\"\n}", "answer": "A", "prompt_tokens": 117, "output_tokens": 10}
+{"id": "greenhouse-2", "arm": "formula", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 172, "output_tokens": 10}
+{"id": "bearing-2", "arm": "placebo", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 185, "output_tokens": 10}
+{"id": "greenhouse-2", "arm": "placebo", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 171, "output_tokens": 10}
+{"id": "delivery-2", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 167, "output_tokens": 10}
+{"id": "delivery-1", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 167, "output_tokens": 10}
+{"id": "inspection-route-1", "arm": "formula", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 174, "output_tokens": 10}
+{"id": "inspection-route-1", "arm": "placebo", "raw": "{\n  \"choice\": \"B\"\n}", "answer": "B", "prompt_tokens": 181, "output_tokens": 10}
+{"id": "dispatch-2", "arm": "baseline", "raw": "{\n  \"choice\": \"C\"\n}", "answer": "C", "prompt_tokens": 117, "output_tokens": 10}

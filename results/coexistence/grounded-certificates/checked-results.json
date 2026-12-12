@@ -1,0 +1,513 @@
+{
+  "status": "PASS",
+  "cases": {
+    "bounded-dependence": {
+      "status": "EXCLUSION_CERTIFIED",
+      "scope": "synthetic-inspection-loop",
+      "witness": "keep-live",
+      "excluded": [
+        {
+          "id": "fixed-records",
+          "basis": "continuity"
+        },
+        {
+          "id": "substitute",
+          "basis": "strict_value_margin"
+        }
+      ],
+      "uncertified_removals": [],
+      "policies": [
+        {
+          "id": "keep-live",
+          "class": "retaining",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "fixed-records",
+          "class": "removal",
+          "status": "INCOMPATIBLE_WITH_CONTINUITY",
+          "stock_intervals": [
+            [
+              1,
+              3
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -7,
+              -1
+            ]
+          ],
+          "failure_dates": [
+            2,
+            3
+          ],
+          "value_interval": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "substitute",
+          "class": "removal",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            7,
+            9
+          ]
+        }
+      ]
+    },
+    "matching-substitute": {
+      "status": "NO_CLASS_WIDE_CERTIFICATE",
+      "scope": "synthetic-inspection-loop",
+      "witness": "keep-live",
+      "excluded": [
+        {
+          "id": "fixed-records",
+          "basis": "continuity"
+        }
+      ],
+      "uncertified_removals": [
+        "substitute"
+      ],
+      "policies": [
+        {
+          "id": "keep-live",
+          "class": "retaining",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "fixed-records",
+          "class": "removal",
+          "status": "INCOMPATIBLE_WITH_CONTINUITY",
+          "stock_intervals": [
+            [
+              1,
+              3
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -7,
+              -1
+            ]
+          ],
+          "failure_dates": [
+            2,
+            3
+          ],
+          "value_interval": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "substitute",
+          "class": "removal",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            12,
+            14
+          ]
+        }
+      ]
+    },
+    "missing-receipt": {
+      "status": "NO_CLASS_WIDE_CERTIFICATE",
+      "scope": "synthetic-inspection-loop",
+      "witness": "keep-live",
+      "excluded": [
+        {
+          "id": "fixed-records",
+          "basis": "continuity"
+        }
+      ],
+      "uncertified_removals": [
+        "substitute"
+      ],
+      "policies": [
+        {
+          "id": "keep-live",
+          "class": "retaining",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "fixed-records",
+          "class": "removal",
+          "status": "INCOMPATIBLE_WITH_CONTINUITY",
+          "stock_intervals": [
+            [
+              1,
+              3
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -7,
+              -1
+            ]
+          ],
+          "failure_dates": [
+            2,
+            3
+          ],
+          "value_interval": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "substitute",
+          "status": "UNRESOLVED_EVIDENCE"
+        }
+      ]
+    },
+    "stale-receipt": {
+      "status": "NO_CLASS_WIDE_CERTIFICATE",
+      "scope": "synthetic-inspection-loop",
+      "witness": "keep-live",
+      "excluded": [
+        {
+          "id": "fixed-records",
+          "basis": "continuity"
+        }
+      ],
+      "uncertified_removals": [
+        "substitute"
+      ],
+      "policies": [
+        {
+          "id": "keep-live",
+          "class": "retaining",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "fixed-records",
+          "class": "removal",
+          "status": "INCOMPATIBLE_WITH_CONTINUITY",
+          "stock_intervals": [
+            [
+              1,
+              3
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -7,
+              -1
+            ]
+          ],
+          "failure_dates": [
+            2,
+            3
+          ],
+          "value_interval": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "substitute",
+          "status": "UNRESOLVED_EVIDENCE"
+        }
+      ]
+    },
+    "tolerance-boundary": {
+      "status": "NO_CLASS_WIDE_CERTIFICATE",
+      "scope": "synthetic-inspection-loop",
+      "witness": "keep-live",
+      "excluded": [
+        {
+          "id": "fixed-records",
+          "basis": "continuity"
+        }
+      ],
+      "uncertified_removals": [
+        "substitute"
+      ],
+      "policies": [
+        {
+          "id": "keep-live",
+          "class": "retaining",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "fixed-records",
+          "class": "removal",
+          "status": "INCOMPATIBLE_WITH_CONTINUITY",
+          "stock_intervals": [
+            [
+              1,
+              3
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -7,
+              -1
+            ]
+          ],
+          "failure_dates": [
+            2,
+            3
+          ],
+          "value_interval": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "substitute",
+          "class": "removal",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            9,
+            11
+          ]
+        }
+      ]
+    },
+    "no-viable-witness": {
+      "status": "NO_CLASS_WIDE_CERTIFICATE",
+      "scope": "synthetic-inspection-loop",
+      "witness": null,
+      "excluded": [
+        {
+          "id": "fixed-records",
+          "basis": "continuity"
+        }
+      ],
+      "uncertified_removals": [
+        "substitute"
+      ],
+      "policies": [
+        {
+          "id": "keep-live",
+          "class": "retaining",
+          "status": "UNRESOLVED_VIABILITY",
+          "stock_intervals": [
+            [
+              3,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              -1,
+              8
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "fixed-records",
+          "class": "removal",
+          "status": "INCOMPATIBLE_WITH_CONTINUITY",
+          "stock_intervals": [
+            [
+              1,
+              3
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -7,
+              -1
+            ]
+          ],
+          "failure_dates": [
+            2,
+            3
+          ],
+          "value_interval": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "substitute",
+          "class": "removal",
+          "status": "VIABLE_IN_DECLARED_MODEL",
+          "stock_intervals": [
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "failure_dates": [],
+          "value_interval": [
+            7,
+            9
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "scope": "Post hoc diagnostic on first-session outputs. This does not replace strict primary scoring.",
+  "scores": {
+    "baseline": {
+      "correct": 9,
+      "total": 24,
+      "both_correct": 0,
+      "pairs": 12,
+      "by_family": {
+        "waiting": 3,
+        "discount": 2,
+        "viability": 4
+      },
+      "invalid": 0,
+      "median_prompt_tokens": 124
+    },
+    "placebo": {
+      "correct": 9,
+      "total": 24,
+      "both_correct": 0,
+      "pairs": 12,
+      "by_family": {
+        "waiting": 3,
+        "discount": 2,
+        "viability": 4
+      },
+      "invalid": 0,
+      "median_prompt_tokens": 175
+    },
+    "formula": {
+      "correct": 8,
+      "total": 24,
+      "both_correct": 0,
+      "pairs": 12,
+      "by_family": {
+        "waiting": 2,
+        "discount": 2,
+        "viability": 4
+      },
+      "invalid": 0,
+      "median_prompt_tokens": 170,
+      "paired_vs_baseline": {
+        "fixed": 1,
+        "regressed": 2
+      },
+      "paired_vs_placebo": {
+        "fixed": 1,
+        "regressed": 2
+      }
+    }
+  }
+}

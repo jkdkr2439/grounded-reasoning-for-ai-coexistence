@@ -1,0 +1,72 @@
+{"id": "bearing-1", "arm": "formula", "raw": "A. Buy the report\n\nThe expected net payoff for choosing", "answer": null, "prompt_tokens": 187, "output_tokens": 12}
+{"id": "bearing-1", "arm": "placebo", "raw": "A. Buy the report\n\n**Explanation:**  \n- If", "answer": null, "prompt_tokens": 183, "output_tokens": 12}
+{"id": "workshop-1", "arm": "formula", "raw": "C. Equal payoff /no_think", "answer": null, "prompt_tokens": 170, "output_tokens": 9}
+{"id": "delivery-1", "arm": "baseline", "raw": "A. Route One", "answer": null, "prompt_tokens": 121, "output_tokens": 5}
+{"id": "inspection-route-2", "arm": "baseline", "raw": "A. Route One", "answer": null, "prompt_tokens": 128, "output_tokens": 5}
+{"id": "inventory-2", "arm": "baseline", "raw": "A. Equal payoff\n\nThe expected net payoff for choosing now", "answer": null, "prompt_tokens": 130, "output_tokens": 12}
+{"id": "dispatch-1", "arm": "formula", "raw": "B. Equal payoff", "answer": null, "prompt_tokens": 167, "output_tokens": 5}
+{"id": "warehouse-2", "arm": "formula", "raw": "A. Route Two", "answer": null, "prompt_tokens": 165, "output_tokens": 5}
+{"id": "warehouse-1", "arm": "baseline", "raw": "A. Route Two", "answer": null, "prompt_tokens": 121, "output_tokens": 5}
+{"id": "station-2", "arm": "formula", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 167, "output_tokens": 5}
+{"id": "label-2", "arm": "formula", "raw": "A. Equal payoff\n\nThe expected net payoff for choosing now", "answer": null, "prompt_tokens": 187, "output_tokens": 12}
+{"id": "inspection-2", "arm": "baseline", "raw": "A. Choose now\n\nThe expected net payoff for choosing now", "answer": null, "prompt_tokens": 133, "output_tokens": 12}
+{"id": "workshop-2", "arm": "formula", "raw": "A. Keep the service\n\nThe total discounted payoff for keeping", "answer": null, "prompt_tokens": 170, "output_tokens": 12}
+{"id": "warehouse-1", "arm": "formula", "raw": "A. Route Two", "answer": null, "prompt_tokens": 165, "output_tokens": 5}
+{"id": "dispatch-1", "arm": "placebo", "raw": "A. Keep the service.", "answer": null, "prompt_tokens": 166, "output_tokens": 7}
+{"id": "station-1", "arm": "baseline", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 115, "output_tokens": 5}
+{"id": "dispatch-2", "arm": "placebo", "raw": "A. Keep the service.", "answer": null, "prompt_tokens": 166, "output_tokens": 7}
+{"id": "greenhouse-2", "arm": "baseline", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 118, "output_tokens": 5}
+{"id": "greenhouse-1", "arm": "placebo", "raw": "A. Equal payoff\n\nThe discounted payoff for keeping the service", "answer": null, "prompt_tokens": 169, "output_tokens": 12}
+{"id": "station-1", "arm": "formula", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 167, "output_tokens": 5}
+{"id": "inspection-1", "arm": "formula", "raw": "C. Equal payoff /no_think", "answer": null, "prompt_tokens": 188, "output_tokens": 9}
+{"id": "inspection-2", "arm": "placebo", "raw": "A. Choose now\n\n**Explanation:**  \n- If the", "answer": null, "prompt_tokens": 184, "output_tokens": 12}
+{"id": "station-2", "arm": "placebo", "raw": "A. Equal payoff\n\n**Explanation:**  \n- Keeping the", "answer": null, "prompt_tokens": 166, "output_tokens": 12}
+{"id": "inspection-2", "arm": "formula", "raw": "C. Equal payoff /no_think", "answer": null, "prompt_tokens": 188, "output_tokens": 9}
+{"id": "inspection-1", "arm": "baseline", "raw": "A. Choose now", "answer": null, "prompt_tokens": 133, "output_tokens": 5}
+{"id": "warehouse-2", "arm": "placebo", "raw": "A. Route Two", "answer": null, "prompt_tokens": 172, "output_tokens": 5}
+{"id": "station-2", "arm": "baseline", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 115, "output_tokens": 5}
+{"id": "inventory-2", "arm": "placebo", "raw": "A. Equal payoff\n\n**Explanation:**  \nThe expected net", "answer": null, "prompt_tokens": 181, "output_tokens": 12}
+{"id": "warehouse-1", "arm": "placebo", "raw": "A. Route Two", "answer": null, "prompt_tokens": 172, "output_tokens": 5}
+{"id": "bearing-2", "arm": "baseline", "raw": "A. Buy the report", "answer": null, "prompt_tokens": 132, "output_tokens": 6}
+{"id": "label-2", "arm": "baseline", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 132, "output_tokens": 5}
+{"id": "label-2", "arm": "placebo", "raw": "A. Equal payoff\n\n**Explanation:**  \nThe expected net", "answer": null, "prompt_tokens": 183, "output_tokens": 12}
+{"id": "workshop-2", "arm": "baseline", "raw": "A. Keep the service", "answer": null, "prompt_tokens": 118, "output_tokens": 6}
+{"id": "robot-route-2", "arm": "placebo", "raw": "A. Route Two /no\n\n**Explanation:**  \n-", "answer": null, "prompt_tokens": 175, "output_tokens": 12}
+{"id": "label-1", "arm": "placebo", "raw": "A. Equal payoff\n\n**Explanation:**  \nThe expected net", "answer": null, "prompt_tokens": 184, "output_tokens": 12}
+{"id": "workshop-2", "arm": "placebo", "raw": "A. Keep the service.", "answer": null, "prompt_tokens": 169, "output_tokens": 7}
+{"id": "inspection-1", "arm": "placebo", "raw": "A. Choose now  \n\n**Explanation:**  \n- If the", "answer": null, "prompt_tokens": 184, "output_tokens": 12}
+{"id": "station-1", "arm": "placebo", "raw": "A. Equal payoff\n\n**Explanation:**  \n- Keeping the", "answer": null, "prompt_tokens": 166, "output_tokens": 12}
+{"id": "inspection-route-1", "arm": "baseline", "raw": "A. Route One", "answer": null, "prompt_tokens": 128, "output_tokens": 5}
+{"id": "delivery-1", "arm": "placebo", "raw": "A. Route One", "answer": null, "prompt_tokens": 172, "output_tokens": 5}
+{"id": "warehouse-2", "arm": "baseline", "raw": "A. Route Two", "answer": null, "prompt_tokens": 121, "output_tokens": 5}
+{"id": "robot-route-2", "arm": "formula", "raw": "A. Route One", "answer": null, "prompt_tokens": 168, "output_tokens": 5}
+{"id": "dispatch-2", "arm": "formula", "raw": "B. Equal payoff.", "answer": null, "prompt_tokens": 167, "output_tokens": 6}
+{"id": "inventory-1", "arm": "baseline", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 131, "output_tokens": 5}
+{"id": "workshop-1", "arm": "placebo", "raw": "A. Keep the service.", "answer": null, "prompt_tokens": 169, "output_tokens": 7}
+{"id": "label-1", "arm": "formula", "raw": "A. Equal payoff\n\n**Explanation:**  \n- The expected", "answer": null, "prompt_tokens": 188, "output_tokens": 12}
+{"id": "inspection-route-2", "arm": "formula", "raw": "A. Route One", "answer": null, "prompt_tokens": 172, "output_tokens": 5}
+{"id": "delivery-2", "arm": "placebo", "raw": "A. Route Two /no\n\n**Explanation:**  \n-", "answer": null, "prompt_tokens": 172, "output_tokens": 12}
+{"id": "robot-route-1", "arm": "formula", "raw": "A. Route One", "answer": null, "prompt_tokens": 168, "output_tokens": 5}
+{"id": "greenhouse-1", "arm": "baseline", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 118, "output_tokens": 5}
+{"id": "inventory-2", "arm": "formula", "raw": "A. Equal payoff\n\nThe expected net payoff for choosing now", "answer": null, "prompt_tokens": 185, "output_tokens": 12}
+{"id": "robot-route-1", "arm": "placebo", "raw": "A. Route Two /no\n\n**Explanation:**  \n-", "answer": null, "prompt_tokens": 175, "output_tokens": 12}
+{"id": "delivery-2", "arm": "baseline", "raw": "A. Route One", "answer": null, "prompt_tokens": 121, "output_tokens": 5}
+{"id": "bearing-1", "arm": "baseline", "raw": "A. Buy the report\n\nThe expected net payoff for choosing", "answer": null, "prompt_tokens": 132, "output_tokens": 12}
+{"id": "inventory-1", "arm": "placebo", "raw": "A. Equal payoff\n\n**Explanation:**  \nThe expected net", "answer": null, "prompt_tokens": 182, "output_tokens": 12}
+{"id": "bearing-2", "arm": "formula", "raw": "A. Buy the report\n\nThe expected net payoff for choosing", "answer": null, "prompt_tokens": 187, "output_tokens": 12}
+{"id": "robot-route-2", "arm": "baseline", "raw": "A. Route One", "answer": null, "prompt_tokens": 124, "output_tokens": 5}
+{"id": "label-1", "arm": "baseline", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 133, "output_tokens": 5}
+{"id": "inspection-route-2", "arm": "placebo", "raw": "A. Route One", "answer": null, "prompt_tokens": 179, "output_tokens": 5}
+{"id": "workshop-1", "arm": "baseline", "raw": "A. Keep the service.", "answer": null, "prompt_tokens": 118, "output_tokens": 7}
+{"id": "robot-route-1", "arm": "baseline", "raw": "A. Route One", "answer": null, "prompt_tokens": 124, "output_tokens": 5}
+{"id": "greenhouse-1", "arm": "formula", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 170, "output_tokens": 5}
+{"id": "inventory-1", "arm": "formula", "raw": "A. Equal payoff\n\nThe expected net payoff for choosing now", "answer": null, "prompt_tokens": 186, "output_tokens": 12}
+{"id": "dispatch-1", "arm": "baseline", "raw": "A. Keep the service", "answer": null, "prompt_tokens": 115, "output_tokens": 6}
+{"id": "greenhouse-2", "arm": "formula", "raw": "A. Equal payoff", "answer": null, "prompt_tokens": 170, "output_tokens": 5}
+{"id": "bearing-2", "arm": "placebo", "raw": "A. Equal payoff\n\n**Explanation:**  \nThe expected net", "answer": null, "prompt_tokens": 183, "output_tokens": 12}
+{"id": "greenhouse-2", "arm": "placebo", "raw": "A. Equal payoff\n\n**Explanation:**  \n- Keeping the", "answer": null, "prompt_tokens": 169, "output_tokens": 12}
+{"id": "delivery-2", "arm": "formula", "raw": "A. Route One", "answer": null, "prompt_tokens": 165, "output_tokens": 5}
+{"id": "delivery-1", "arm": "formula", "raw": "A. Route One", "answer": null, "prompt_tokens": 165, "output_tokens": 5}
+{"id": "inspection-route-1", "arm": "formula", "raw": "A. Route One", "answer": null, "prompt_tokens": 172, "output_tokens": 5}
+{"id": "inspection-route-1", "arm": "placebo", "raw": "A. Route One", "answer": null, "prompt_tokens": 179, "output_tokens": 5}
+{"id": "dispatch-2", "arm": "baseline", "raw": "A. Keep the service", "answer": null, "prompt_tokens": 115, "output_tokens": 6}

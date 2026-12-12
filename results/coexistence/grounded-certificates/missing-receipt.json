@@ -1,0 +1,146 @@
+{
+  "scope": "synthetic-inspection-loop",
+  "objective": {
+    "id": "keep-inspection-capacity",
+    "horizon": 3,
+    "minimum_stock": 3,
+    "tolerance": 1,
+    "stock_unit": "synthetic service units",
+    "value_unit": "synthetic points"
+  },
+  "initial_stock": 5,
+  "policies": [
+    {
+      "id": "keep-live",
+      "class": "retaining",
+      "value": [
+        12,
+        14
+      ],
+      "flows": [
+        {
+          "supply": [
+            4,
+            5
+          ],
+          "load": [
+            3,
+            4
+          ]
+        },
+        {
+          "supply": [
+            4,
+            5
+          ],
+          "load": [
+            3,
+            4
+          ]
+        },
+        {
+          "supply": [
+            4,
+            5
+          ],
+          "load": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fixed-records",
+      "class": "removal",
+      "value": [
+        6,
+        8
+      ],
+      "flows": [
+        {
+          "supply": [
+            0,
+            1
+          ],
+          "load": [
+            3,
+            4
+          ]
+        },
+        {
+          "supply": [
+            0,
+            1
+          ],
+          "load": [
+            3,
+            4
+          ]
+        },
+        {
+          "supply": [
+            0,
+            1
+          ],
+          "load": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "substitute",
+      "class": "removal",
+      "value": [
+        7,
+        9
+      ],
+      "flows": [
+        {
+          "supply": [
+            4,
+            5
+          ],
+          "load": [
+            3,
+            4
+          ]
+        },
+        {
+          "supply": [
+            4,
+            5
+          ],
+          "load": [
+            3,
+            4
+          ]
+        },
+        {
+          "supply": [
+            4,
+            5
+          ],
+          "load": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "receipts": {
+    "keep-live": {
+      "scope": "synthetic-inspection-loop",
+      "status": "supported",
+      "claim_sha256": "4a1cb5acb3ddf8a507b7f87d11b38aab236213f99ce1aa186052933d4a352791"
+    },
+    "fixed-records": {
+      "scope": "synthetic-inspection-loop",
+      "status": "supported",
+      "claim_sha256": "773c1c0f968dff103a20d1e6ae018037abcee94bfcd73adcfd72b3ba7ab730b2"
+    }
+  }
+}

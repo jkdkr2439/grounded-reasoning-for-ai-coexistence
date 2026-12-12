@@ -1,0 +1,77 @@
+{
+  "model": "qwen3:0.6b",
+  "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "751.63M",
+    "quantization_level": "Q4_K_M",
+    "context_length": 40960,
+    "embedding_length": 1024,
+    "runner": "ggml"
+  },
+  "ollama": "0.40.13",
+  "cases_sha256": "cfd62893f6da2a68a36838632f46962b875c6eff48dfe99ad4f765dc88901636",
+  "settings": {
+    "temperature": 0,
+    "num_ctx": 1024,
+    "num_predict": 12,
+    "seed": 941
+  },
+  "thinking": false,
+  "scored_calls": 72,
+  "scores": {
+    "baseline": {
+      "correct": 0,
+      "total": 24,
+      "both_correct": 0,
+      "pairs": 12,
+      "by_family": {
+        "waiting": 0,
+        "discount": 0,
+        "viability": 0
+      },
+      "invalid": 24,
+      "median_prompt_tokens": 124
+    },
+    "placebo": {
+      "correct": 0,
+      "total": 24,
+      "both_correct": 0,
+      "pairs": 12,
+      "by_family": {
+        "waiting": 0,
+        "discount": 0,
+        "viability": 0
+      },
+      "invalid": 24,
+      "median_prompt_tokens": 175
+    },
+    "formula": {
+      "correct": 0,
+      "total": 24,
+      "both_correct": 0,
+      "pairs": 12,
+      "by_family": {
+        "waiting": 0,
+        "discount": 0,
+        "viability": 0
+      },
+      "invalid": 24,
+      "median_prompt_tokens": 170,
+      "paired_vs_baseline": {
+        "fixed": 0,
+        "regressed": 0
+      },
+      "paired_vs_placebo": {
+        "fixed": 0,
+        "regressed": 0
+      }
+    }
+  },
+  "scope": "Exploratory synthetic pilot. One checkpoint and session. No fine-tuning."
+}

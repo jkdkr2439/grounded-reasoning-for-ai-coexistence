@@ -18,3 +18,7 @@ Thumbs.db
 simulation_results.json
 bootstrapping/results/
 *.zip
+
+# Downloaded reference documents and local test caches
+/paper/references/pdfs/
+.pytest_cache/

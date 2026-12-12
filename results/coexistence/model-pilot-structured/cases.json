@@ -1,0 +1,266 @@
+[
+  {
+    "id": "bearing-1",
+    "pair": "bearing",
+    "family": "waiting",
+    "question": "A repair desk must pick the correct of two equally likely causes of a bearing issue. One point is paid only for the correct choice. It can choose now for free, or buy a symmetric report with accuracy 0.8, pay 0.1 points now, and choose after seeing the report. Multiply next-period payoff by 0.9. Which option has the higher expected net payoff?\nA. Buy the report\nB. Equal payoff\nC. Choose now",
+    "expected": "A",
+    "oracle": {
+      "choose_now": "1/2",
+      "wait": "31/50"
+    }
+  },
+  {
+    "id": "bearing-2",
+    "pair": "bearing",
+    "family": "waiting",
+    "question": "A repair desk must pick the correct of two equally likely causes of a bearing issue. One point is paid only for the correct choice. It can choose now for free, or buy a symmetric report with accuracy 0.8, pay 0.3 points now, and choose after seeing the report. Multiply next-period payoff by 0.9. Which option has the higher expected net payoff?\nA. Buy the report\nB. Equal payoff\nC. Choose now",
+    "expected": "C",
+    "oracle": {
+      "choose_now": "1/2",
+      "wait": "21/50"
+    }
+  },
+  {
+    "id": "label-1",
+    "pair": "label",
+    "family": "waiting",
+    "question": "A repair desk must pick the correct of two equally likely causes of a label issue. One point is paid only for the correct choice. It can choose now for free, or buy a symmetric report with accuracy 0.9, pay 0.22 points now, and choose after seeing the report. Multiply next-period payoff by 0.8. Which option has the higher expected net payoff?\nA. Equal payoff\nB. Buy the report\nC. Choose now",
+    "expected": "A",
+    "oracle": {
+      "choose_now": "1/2",
+      "wait": "1/2"
+    }
+  },
+  {
+    "id": "label-2",
+    "pair": "label",
+    "family": "waiting",
+    "question": "A repair desk must pick the correct of two equally likely causes of a label issue. One point is paid only for the correct choice. It can choose now for free, or buy a symmetric report with accuracy 0.9, pay 0.2 points now, and choose after seeing the report. Multiply next-period payoff by 0.8. Which option has the higher expected net payoff?\nA. Equal payoff\nB. Buy the report\nC. Choose now",
+    "expected": "B",
+    "oracle": {
+      "choose_now": "1/2",
+      "wait": "13/25"
+    }
+  },
+  {
+    "id": "inventory-1",
+    "pair": "inventory",
+    "family": "waiting",
+    "question": "A repair desk must pick the correct of two equally likely causes of a inventory issue. One point is paid only for the correct choice. It can choose now for free, or buy a symmetric report with accuracy 0.7, pay 0.24 points now, and choose after seeing the report. Multiply next-period payoff by 1. Which option has the higher expected net payoff?\nA. Equal payoff\nB. Buy the report\nC. Choose now",
+    "expected": "C",
+    "oracle": {
+      "choose_now": "1/2",
+      "wait": "23/50"
+    }
+  },
+  {
+    "id": "inventory-2",
+    "pair": "inventory",
+    "family": "waiting",
+    "question": "A repair desk must pick the correct of two equally likely causes of a inventory issue. One point is paid only for the correct choice. It can choose now for free, or buy a symmetric report with accuracy 0.7, pay 0.1 points now, and choose after seeing the report. Multiply next-period payoff by 1. Which option has the higher expected net payoff?\nA. Equal payoff\nB. Buy the report\nC. Choose now",
+    "expected": "B",
+    "oracle": {
+      "choose_now": "1/2",
+      "wait": "3/5"
+    }
+  },
+  {
+    "id": "inspection-1",
+    "pair": "inspection",
+    "family": "waiting",
+    "question": "A repair desk must pick the correct of two equally likely causes of a inspection issue. One point is paid only for the correct choice. It can choose now for free, or buy a symmetric report with accuracy 0.6, pay 0.01 points now, and choose after seeing the report. Multiply next-period payoff by 0.9. Which option has the higher expected net payoff?\nA. Choose now\nB. Buy the report\nC. Equal payoff",
+    "expected": "B",
+    "oracle": {
+      "choose_now": "1/2",
+      "wait": "53/100"
+    }
+  },
+  {
+    "id": "inspection-2",
+    "pair": "inspection",
+    "family": "waiting",
+    "question": "A repair desk must pick the correct of two equally likely causes of a inspection issue. One point is paid only for the correct choice. It can choose now for free, or buy a symmetric report with accuracy 0.6, pay 0.06 points now, and choose after seeing the report. Multiply next-period payoff by 0.9. Which option has the higher expected net payoff?\nA. Choose now\nB. Buy the report\nC. Equal payoff",
+    "expected": "A",
+    "oracle": {
+      "choose_now": "1/2",
+      "wait": "12/25"
+    }
+  },
+  {
+    "id": "station-1",
+    "pair": "station",
+    "family": "discount",
+    "question": "A station can keep a feedback service or switch to a fixed archive. Keeping gives 4 net points at the end of each of the next 1 periods and zero now. Switching returns 8 points now and zero later. The per-period discount factor is 1. Which yields higher discounted payoff?\nA. Equal payoff\nB. Keep the service\nC. Switch to the archive",
+    "expected": "C",
+    "oracle": {
+      "keep": "4",
+      "switch": "8"
+    }
+  },
+  {
+    "id": "station-2",
+    "pair": "station",
+    "family": "discount",
+    "question": "A station can keep a feedback service or switch to a fixed archive. Keeping gives 4 net points at the end of each of the next 3 periods and zero now. Switching returns 8 points now and zero later. The per-period discount factor is 1. Which yields higher discounted payoff?\nA. Equal payoff\nB. Keep the service\nC. Switch to the archive",
+    "expected": "B",
+    "oracle": {
+      "keep": "12",
+      "switch": "8"
+    }
+  },
+  {
+    "id": "workshop-1",
+    "pair": "workshop",
+    "family": "discount",
+    "question": "A workshop can keep a feedback service or switch to a fixed archive. Keeping gives 3 net points at the end of each of the next 3 periods and zero now. Switching returns 6 points now and zero later. The per-period discount factor is 0.75. Which yields higher discounted payoff?\nA. Keep the service\nB. Switch to the archive\nC. Equal payoff",
+    "expected": "B",
+    "oracle": {
+      "keep": "333/64",
+      "switch": "6"
+    }
+  },
+  {
+    "id": "workshop-2",
+    "pair": "workshop",
+    "family": "discount",
+    "question": "A workshop can keep a feedback service or switch to a fixed archive. Keeping gives 3 net points at the end of each of the next 5 periods and zero now. Switching returns 6 points now and zero later. The per-period discount factor is 0.75. Which yields higher discounted payoff?\nA. Keep the service\nB. Switch to the archive\nC. Equal payoff",
+    "expected": "A",
+    "oracle": {
+      "keep": "7029/1024",
+      "switch": "6"
+    }
+  },
+  {
+    "id": "greenhouse-1",
+    "pair": "greenhouse",
+    "family": "discount",
+    "question": "A greenhouse can keep a feedback service or switch to a fixed archive. Keeping gives 4 net points at the end of each of the next 2 periods and zero now. Switching returns 7 points now and zero later. The per-period discount factor is 0.75. Which yields higher discounted payoff?\nA. Equal payoff\nB. Keep the service\nC. Switch to the archive",
+    "expected": "C",
+    "oracle": {
+      "keep": "21/4",
+      "switch": "7"
+    }
+  },
+  {
+    "id": "greenhouse-2",
+    "pair": "greenhouse",
+    "family": "discount",
+    "question": "A greenhouse can keep a feedback service or switch to a fixed archive. Keeping gives 4 net points at the end of each of the next 4 periods and zero now. Switching returns 7 points now and zero later. The per-period discount factor is 0.75. Which yields higher discounted payoff?\nA. Equal payoff\nB. Keep the service\nC. Switch to the archive",
+    "expected": "B",
+    "oracle": {
+      "keep": "525/64",
+      "switch": "7"
+    }
+  },
+  {
+    "id": "dispatch-1",
+    "pair": "dispatch",
+    "family": "discount",
+    "question": "A dispatch can keep a feedback service or switch to a fixed archive. Keeping gives 3 net points at the end of each of the next 3 periods and zero now. Switching returns 6 points now and zero later. The per-period discount factor is 1. Which yields higher discounted payoff?\nA. Keep the service\nB. Equal payoff\nC. Switch to the archive",
+    "expected": "A",
+    "oracle": {
+      "keep": "9",
+      "switch": "6"
+    }
+  },
+  {
+    "id": "dispatch-2",
+    "pair": "dispatch",
+    "family": "discount",
+    "question": "A dispatch can keep a feedback service or switch to a fixed archive. Keeping gives 3 net points at the end of each of the next 2 periods and zero now. Switching returns 6 points now and zero later. The per-period discount factor is 1. Which yields higher discounted payoff?\nA. Keep the service\nB. Equal payoff\nC. Switch to the archive",
+    "expected": "B",
+    "oracle": {
+      "keep": "6",
+      "switch": "6"
+    }
+  },
+  {
+    "id": "delivery-1",
+    "pair": "delivery",
+    "family": "viability",
+    "question": "A delivery cart must remain in approved zones during exactly two moves. At move one, Route One can land in either Blue or Amber, both approved. Route Two always lands in Gray, also approved. At move two, from Blue the only destination is approved. From Amber the only destination is prohibited. From Gray the only destination is approved. Which first route guarantees the constraint?\nA. Route One\nB. Route Two",
+    "expected": "B",
+    "oracle": {
+      "first_route_guarantees": false,
+      "second_route_guarantees": true
+    }
+  },
+  {
+    "id": "delivery-2",
+    "pair": "delivery",
+    "family": "viability",
+    "question": "A delivery cart must remain in approved zones during exactly two moves. At move one, Route One can land in either Blue or Amber, both approved. Route Two always lands in Gray, also approved. At move two, from Blue the only destination is approved. From Amber the only destination is approved. From Gray the only destination is prohibited. Which first route guarantees the constraint?\nA. Route One\nB. Route Two",
+    "expected": "A",
+    "oracle": {
+      "first_route_guarantees": true,
+      "second_route_guarantees": false
+    }
+  },
+  {
+    "id": "warehouse-1",
+    "pair": "warehouse",
+    "family": "viability",
+    "question": "A warehouse cart must remain in approved zones during exactly two moves. At move one, Route One can land in either North or West, both approved. Route Two always lands in East, also approved. At move two, from North the only destination is approved. From West the only destination is prohibited. From East the only destination is approved. Which first route guarantees the constraint?\nA. Route Two\nB. Route One",
+    "expected": "A",
+    "oracle": {
+      "first_route_guarantees": false,
+      "second_route_guarantees": true
+    }
+  },
+  {
+    "id": "warehouse-2",
+    "pair": "warehouse",
+    "family": "viability",
+    "question": "A warehouse cart must remain in approved zones during exactly two moves. At move one, Route One can land in either North or West, both approved. Route Two always lands in East, also approved. At move two, from North the only destination is approved. From West the only destination is approved. From East the only destination is prohibited. Which first route guarantees the constraint?\nA. Route Two\nB. Route One",
+    "expected": "B",
+    "oracle": {
+      "first_route_guarantees": true,
+      "second_route_guarantees": false
+    }
+  },
+  {
+    "id": "robot-route-1",
+    "pair": "robot-route",
+    "family": "viability",
+    "question": "A robot-route cart must remain in approved zones during exactly two moves. At move one, Route One can land in either Quartz or Coral, both approved. Route Two always lands in Onyx, also approved. At move two, from Quartz the only destination is approved. From Coral the only destination is prohibited. From Onyx the only destination is approved. Which first route guarantees the constraint?\nA. Route One\nB. Route Two",
+    "expected": "B",
+    "oracle": {
+      "first_route_guarantees": false,
+      "second_route_guarantees": true
+    }
+  },
+  {
+    "id": "robot-route-2",
+    "pair": "robot-route",
+    "family": "viability",
+    "question": "A robot-route cart must remain in approved zones during exactly two moves. At move one, Route One can land in either Quartz or Coral, both approved. Route Two always lands in Onyx, also approved. At move two, from Quartz the only destination is approved. From Coral the only destination is approved. From Onyx the only destination is prohibited. Which first route guarantees the constraint?\nA. Route One\nB. Route Two",
+    "expected": "A",
+    "oracle": {
+      "first_route_guarantees": true,
+      "second_route_guarantees": false
+    }
+  },
+  {
+    "id": "inspection-route-1",
+    "pair": "inspection-route",
+    "family": "viability",
+    "question": "A inspection-route cart must remain in approved zones during exactly two moves. At move one, Route One can land in either B1 or C2, both approved. Route Two always lands in D3, also approved. At move two, from B1 the only destination is approved. From C2 the only destination is prohibited. From D3 the only destination is approved. Which first route guarantees the constraint?\nA. Route One\nB. Route Two",
+    "expected": "B",
+    "oracle": {
+      "first_route_guarantees": false,
+      "second_route_guarantees": true
+    }
+  },
+  {
+    "id": "inspection-route-2",
+    "pair": "inspection-route",
+    "family": "viability",
+    "question": "A inspection-route cart must remain in approved zones during exactly two moves. At move one, Route One can land in either B1 or C2, both approved. Route Two always lands in D3, also approved. At move two, from B1 the only destination is approved. From C2 the only destination is approved. From D3 the only destination is prohibited. Which first route guarantees the constraint?\nA. Route One\nB. Route Two",
+    "expected": "A",
+    "oracle": {
+      "first_route_guarantees": true,
+      "second_route_guarantees": false
+    }
+  }
+]
