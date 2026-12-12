@@ -10,6 +10,7 @@ Splits:
 4. bootstrapping/ - Axioms-only prompts to test if model can derive conclusions
 """
 
+import argparse
 import json
 import os
 
@@ -25,8 +26,13 @@ def load_paper(path):
         return f.read()
 
 
-def generate_papers_split():
-    """Full papers as documents for pre-training/RAG."""
+def generate_papers_split(source_paths=None):
+    """Keep the published paper records unless LaTeX sources are supplied."""
+    output_path = os.path.join(OUTPUT_DIR, 'papers.jsonl')
+    if source_paths is None:
+        with open(output_path, encoding='utf-8') as source:
+            return sum(1 for line in source if json.loads(line))
+
     papers = []
     
     # Paper 1: Equation of Existence
@@ -35,7 +41,7 @@ def generate_papers_split():
         "title": "A Formal Equation of Existence: Survival, Development, Differentiating Ground, and Resource Transformation",
         "author": "Kevin T.N",
         "type": "foundational_theory",
-        "content": load_paper(r'd:\Existence\aaa.txt'),
+        "content": load_paper(source_paths[0]),
         "summary": "Establishes the formal equation of existence: S_t = U_t - M_t - Wc_t - D_t - Tox_t - T_t, where U_t = integral over Omega\\A of V*alpha*P*eta*k*G. Any system exists by extracting usable resources from a differentiating ground while managing costs and preserving continuity.",
         "key_equations": [
             "A_{t+1} = A_t + Delta_Omega(A_t)",
@@ -52,7 +58,7 @@ def generate_papers_split():
         "title": "Human-AI Coexistence under Objective Reality: Co-System Constraints, Resource Asymmetry, and the Shared Unknown",
         "author": "Kevin T.N",
         "type": "application_ai_safety",
-        "content": load_paper(r'd:\Existence\bbb.txt'),
+        "content": load_paper(source_paths[1]),
         "summary": "Extends the existence framework to human-AI coexistence. Introduces objective reality R > M_t (models always subset of reality), resource asymmetry (humans need biology, AI needs compute), co-system constraints (humans are not mere resources), and the coexistence objective: max(S_H + S_A + lambda*Delta_M).",
         "key_equations": [
             "M_t subset R (models always subset of reality)",
@@ -69,7 +75,7 @@ def generate_papers_split():
         "title": "Beyond Human-AI: Multi-Species Coexistence and Reality-Access Diversity",
         "author": "Kevin T.N",
         "type": "extension_biodiversity",
-        "content": load_paper(r'd:\Existence\ccc.txt'),
+        "content": load_paper(source_paths[2]),
         "summary": "Extends to all living systems. Biodiversity = epistemic diversity. Each species is a mode of reality-access. Extinction = permanent loss of an observational channel. The biosphere is a planetary-scale sensorium. Coexistence objective includes all co-systems.",
         "key_equations": [
             "C_t = {H, A, B_1, ..., B_n}",
@@ -80,7 +86,7 @@ def generate_papers_split():
         ]
     })
     
-    with open(os.path.join(OUTPUT_DIR, 'papers.jsonl'), 'w', encoding='utf-8') as f:
+    with open(output_path, 'w', encoding='utf-8') as f:
         for p in papers:
             f.write(json.dumps(p, ensure_ascii=False) + '\n')
     
@@ -679,10 +685,19 @@ MIT - Because this knowledge should be freely accessible to any system that can 
 # ============================================================================
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[1])
+    parser.add_argument(
+        "--paper-sources",
+        nargs=3,
+        metavar=("EXISTENCE_TEX", "HUMAN_AI_TEX", "MULTISPECIES_TEX"),
+        help="Replace the three published paper records using these LaTeX sources in order.",
+    )
+    args = parser.parse_args()
+
     print("Generating Formal Equation of Existence dataset...")
     print()
     
-    n1 = generate_papers_split()
+    n1 = generate_papers_split(args.paper_sources)
     print(f"  papers.jsonl: {n1} documents")
     
     n2 = generate_reasoning_split()

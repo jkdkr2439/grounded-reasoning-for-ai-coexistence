@@ -59,4 +59,8 @@ python tests/test_entity_as_resource.py
 The [dataset](dataset/) and [attention experiments](experiments/) document
 related exploratory work.
 
+The dataset generator uses the published paper records in `dataset/papers.jsonl`
+by default. To regenerate those records from separate LaTeX sources, run
+`python dataset/generate_dataset.py --help` for the input order.
+
 [License](LICENSE)
