@@ -202,7 +202,7 @@ Grounded reasoning can give an AI an instrumental reason to preserve people with
 
 ## References
 
-[1] Kevin T.N. *The Formal Equation of Coexistence*. Earlier manuscript. [Repository](https://github.com/jkdkr2439/grounded-reasoning-for-ai-coexistence) · [PDF](https://raw.githubusercontent.com/jkdkr2439/grounded-reasoning-for-ai-coexistence/1398ca83886a36ecaaf10bad9f81d0cd62ea9cfc/paper/Formal_Equation_of_Existence_Kevin_TN.pdf).
+[1] Kevin T.N. *The Formal Equation of Coexistence*. Author's initial concept paper. [PDF](https://raw.githubusercontent.com/jkdkr2439/grounded-reasoning-for-ai-coexistence/1398ca83886a36ecaaf10bad9f81d0cd62ea9cfc/paper/Formal_Equation_of_Existence_Kevin_TN.pdf).
 
 [2] W. Menefee, J. Jenks, C. Mazzasette and K.-L. Nguyen. Homeostasis. *Human Anatomy (OERI)*, §1.5. [Chapter](https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Human_Anatomy_(OERI)/01%3A_An_Introduction_to_the_Human_Body/1.05%3A_Homeostasis) · [PDF](https://med.libretexts.org/@api/deki/pages/22250/pdf/1.5%253A%2bHomeostasis.pdf).
 
@@ -227,7 +227,7 @@ Grounded reasoning can give an AI an instrumental reason to preserve people with
 
 Kevin T.N, Epistemologist, Viet Nam, supplied the research direction and central argument. AI assistance supported specification, proof development, verification and writing. This is a preprint.
 
-The paper accompanies four types of materials: the prior framework [1], a Lean file with precisely stated lemmas, a finite certificate checker and synthetic examples, and retained records of the prompting pilot. The source-level checks can be rerun independently. They do not certify the scope or empirical truth of a real-world causal premise.
+The author's initial concept paper [1] framed the research question and set the direction for this study. The accompanying materials include a Lean file with precisely stated lemmas, a finite certificate checker with synthetic examples, and records of the prompting pilot. The source-level checks can be rerun independently. They do not certify the scope or empirical truth of a real-world causal premise.
 
 The evidence field in the synthetic instances names a claim, scope and support status. The checker requires matching references before computing a conclusion. The status declared in a file is not an empirical authentication mechanism. A production interface would have to bind those identifiers to observations and evidence that an independent system is authorized to verify. It would have to defend against fabricated, stale or mis-scoped records and verify the actual action after selection.
 

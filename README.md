@@ -44,7 +44,9 @@ local model run.
 ## Earlier work
 
 [The Formal Equation of Coexistence](paper/Formal_Equation_of_Existence_Kevin_TN.pdf)
-and its [LaTeX source](paper/unified_paper.tex) document the original framework.
+is the author's initial concept paper. It framed the research question and set
+the direction for the present study. Its [LaTeX source](paper/unified_paper.tex)
+is also available.
 The earlier [simulation](simulations/) and [validation scripts](tests/)
 use the NumPy dependency in [requirements.txt](requirements.txt).
 
